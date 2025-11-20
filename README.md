@@ -1,88 +1,98 @@
-🎬 Netflix Movie Dataset Analysis
+# 🎬 Netflix Movie Analysis Project
 
-An Exploratory Data Analysis Project
+A data analysis project exploring movie trends, genres, popularity, and voting patterns on Netflix.  
+This project provides insights into the types of movies that perform best, the highest-voted films, popularity distributions, and yearly content production trends.
 
-📘 Overview
+---
 
-This project focuses on analyzing a movie dataset to uncover trends related to genres, popularity, ratings, and yearly release patterns. The goal is to understand which types of movies perform well, how popularity is distributed, and which years were the most active for film releases.
+## 📌 Table of Contents
+- [Project Overview](#project-overview)
+- [Dataset Description](#dataset-description)
+- [Data Cleaning](#data-cleaning)
+- [Exploratory Data Analysis (EDA)](#exploratory-data-analysis-eda)
+- [Data Visualization](#data-visualization)
+- [Insights](#insights)
+- [Conclusion](#conclusion)
+- [How to Run](#how-to-run)
+- [Requirements](#requirements)
 
-The dataset contains movie titles, genres, ratings, popularity scores, and release dates, allowing for meaningful exploratory analysis and visualizations.
+---
 
-📂 Key Findings (Insights)
-1. Most Frequent Genres
+## 📢 Project Overview
+This project analyzes a Netflix movie dataset to understand:
+- Which genres are most common  
+- Which movies received the highest votes  
+- Which movies are most/least popular  
+- Year-wise film production trends  
+- Patterns in movie popularity categories  
 
-The top genres were Drama, Comedy, Action, and Thriller.
+The goal is to extract meaningful insights that reflect user preferences and platform trends.
 
-Least frequent genres included Western, Documentary, TV Movies, and Music.
+---
 
-2. Highest Rated Movie
+## 📊 Dataset Description
+The dataset includes:
+- Movie titles  
+- Genres  
+- Popularity scores  
+- Vote counts & vote averages  
+- Release years  
+- Additional metadata  
 
-Spider-Man: No Way Home had the highest vote average.
+The dataset was provided as a CSV file (`mymoviedb.csv`).
 
-Genre: Action, Adventure, Science Fiction
+---
 
-3. Popularity Distribution
+## 🧹 Data Cleaning
+The following steps were performed:
+- Removed null or missing values  
+- Corrected inconsistent genre formatting  
+- Converted data types (e.g., release year, vote counts)  
+- Created additional columns (e.g., popularity categories)  
+- Filtered out incomplete records  
 
-Movies could be grouped into:
+---
 
-Most popular
+## 🔍 Exploratory Data Analysis (EDA)
+EDA involved:
+- Identifying top genres  
+- Finding highest voted and most/least popular films  
+- Visualizing year-wise film production  
+- Understanding vote average and popularity distributions  
 
-Above average
+---
 
-Below average
-
-Least popular
-
-Popularity is heavily concentrated among a small number of titles.
-
-4. Least Popular Movie
-
-The United States vs. Billie Holiday
-
-Genre: Music, Drama, History
-
-5. Most Active Movie Release Year
-
-2020 had the highest number of movies, with approximately 14,000 releases.
-
-🛠 Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-Jupyter Notebook
-
-🧹 Data Cleaning
-
-Handled missing values
-
-Converted data types (e.g., dates, numerics)
-
-Removed duplicates
-
-Cleaned genre and text fields
-
-📊 Exploratory Data Analysis
-
+## 📈 Data Visualization
 Visualizations included:
+- Genre frequency bar charts  
+- Popularity distribution plots  
+- Highest-voted movie comparison  
+- Year-wise movie production graph  
 
-Genre frequency bar charts
+(All visualizations available in the Jupyter notebook.)
 
-Popularity distribution plots
+---
 
-Rating analysis
+## 💡 Insights
+- **Drama, Comedy, Action, and Thriller** are the most dominant genres.  
+- **Western** is the least common genre, followed by *Documentary*, *TV Movies*, and *Music*.  
+- **Spider-Man: No Way Home** has the highest votes, belonging to **Action, Adventure, Science Fiction** genres.  
+- Popularity distribution:  
+  - **Average** movies appear most frequently  
+  - Followed by **Popular**, **Below Average**, and **Not Popular**  
+- The least popular movie is **The United States vs Billie Holiday** (Music, Drama, History).  
+- **2020** recorded the highest number of movies (~14,000).
 
-Release-year trends
+---
 
-Most/least popular movie identification
+## 🏁 Conclusion
+The analysis reveals strong viewer inclination toward story-driven and action-packed genres. Popular movies are mostly mainstream productions, while niche genres remain limited in exposure. High engagement for movies like *Spider-Man: No Way Home* proves the continued popularity of franchise films. The year 2020 saw an unprecedented rise in movie production, driven by streaming demand.
 
-🏁 Conclusion
+This project demonstrates how data analytics can provide actionable insights into content performance and platform trends.
 
-The dataset shows that mainstream genres dominate the movie landscape, popularity is unevenly distributed among titles, and global events such as the 2020 pandemic significantly influenced movie release volumes. This analysis provides a strong foundation for deeper study, such as popularity prediction or genre-based recommendation systems.
+---
+
+## ▶ How to Run
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/mubasher142/netflix-movie-analysis.git

@@ -1,0 +1,9 @@
+# Ignore Python cache
+__pycache__/
+
+# Ignore Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Ignore system files (Mac & Windows)
+.DS_Store
+Thumbs.db
